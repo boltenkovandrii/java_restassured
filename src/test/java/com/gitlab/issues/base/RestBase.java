@@ -34,8 +34,8 @@ public class RestBase {
             .logConfig(logConfig().blacklistHeader("PRIVATE-TOKEN"));
 
     private static final CompositeConfiguration CONFIG = TestConfig.getConfiguration();
-    private final int maxAttempts = CONFIG.getInt("RetryAttempts", 3);
-    private final long retryBaseDelay = CONFIG.getLong("RetryBaseDelay", 500);
+    private final int maxAttempts = CONFIG.getInt("RetryAttempts", 5);
+    private final long retryBaseDelay = CONFIG.getLong("RetryBaseDelay", 700);
     private final long maxDelay = CONFIG.getLong("RetryMaxDelay", 60000);
     private final long maxJitter = CONFIG.getLong("RetryMaxJitter", 200);
 
